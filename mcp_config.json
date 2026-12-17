@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "bridge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=gemini-local-master-hub",
+        "ask-gemini-mcp"
+      ],
+      "env": {
+        "GEMINI_HUB_URL": "http://127.0.0.1:28790"
+      }
+    }
+  }
+}

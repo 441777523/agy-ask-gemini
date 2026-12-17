@@ -1,0 +1,27 @@
+{
+  "name": "ask-gemini",
+  "displayName": "Ask Gemini",
+  "version": "0.2.2",
+  "description": "Offload heavy, high-token codebase exploration, auditing, refactoring, and media tasks to local Gemini Desktop via gemini-local-master-hub to save Antigravity quota.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "SoftSky (441777523)",
+    "url": "https://github.com/441777523"
+  },
+  "homepage": "https://github.com/441777523/agy-ask-gemini",
+  "repository": "https://github.com/441777523/agy-ask-gemini",
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "gemini",
+    "gemini-desktop",
+    "mcp",
+    "delegation",
+    "quota-saving"
+  ],
+  "suggestedPrompts": [
+    "Check local Gemini Desktop bridge status before offloading a task",
+    "Delegate a read-only audit of this repository to local Gemini Desktop",
+    "Fetch the completed receipt for a previous ask_gemini task"
+  ]
+}
