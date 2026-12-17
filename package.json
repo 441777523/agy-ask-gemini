@@ -1,0 +1,38 @@
+{
+  "name": "agy-ask-gemini",
+  "version": "0.2.2",
+  "description": "Antigravity reverse-delegation plugin: offload heavy, high-token codebase exploration, audits, refactoring, and media tasks to local Gemini Desktop via gemini-local-master-hub.",
+  "type": "module",
+  "license": "MIT",
+  "author": "SoftSky (441777523)",
+  "homepage": "https://github.com/441777523/agy-ask-gemini",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/441777523/agy-ask-gemini.git"
+  },
+  "bugs": {
+    "url": "https://github.com/441777523/agy-ask-gemini/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "gemini",
+    "gemini-desktop",
+    "mcp",
+    "delegation",
+    "quota-saving"
+  ],
+  "files": [
+    "plugin.json",
+    "mcp_config.json",
+    "assets/",
+    "skills/",
+    "README.md",
+    "README_EN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

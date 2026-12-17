@@ -9,6 +9,8 @@
 *Background UIA injection (no focus stealing) · Compact file-receipt protocol · 150s host-safe timeout + async polling · 7-day auto receipt cleanup*
 
 <p>
+  <a href="https://wool.softsky.site/?sort=new"><img src="https://img.shields.io/badge/SoftSky%20Free%20AI%20Radar-7500%2B%20Free%20APIs%20%26%20Cloud-ff6b00?style=flat-square&logo=cloudflare&logoColor=white" alt="SoftSky Global Free AI & Cloud Resource Radar" /></a>
+  <a href="https://www.npmjs.com/package/agy-ask-gemini"><img src="https://img.shields.io/npm/v/agy-ask-gemini?style=flat-square&logo=npm&label=npm&color=007ec6" alt="npm" /></a>
   <a href="https://github.com/441777523/agy-ask-gemini/releases"><img src="https://img.shields.io/github/v/release/441777523/agy-ask-gemini?style=flat-square&color=3b82f6" alt="Release" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/441777523/agy-ask-gemini?style=flat-square&color=16a34a" alt="License" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20(Gemini.exe)-0078d4?style=flat-square" alt="Windows" />
@@ -21,6 +23,10 @@
 </div>
 
 ---
+
+> [!TIP]
+> ### 🔥 Featured Companion Site · Global Free AI & Cloud Resource Radar: [**https://wool.softsky.site/?sort=new**](https://wool.softsky.site/?sort=new)
+> Live-curated directory of **7,500+** verified free LLM APIs, no-card credits, free image/video generators, forever-free VPS/GPUs, residential IPs & domains — auto-updated every 10 minutes!
 
 ## Features
 
