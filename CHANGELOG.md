@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.3] - 2026-12-19
+- **Aligned with `gemini-local-master-hub@^2.11.1` (`ask-gemini-mcp` `v0.2.3`)**: Pinned `--package=gemini-local-master-hub@^2.11.1` so `npx` always uses the hardened `v0.2.3` bridge (symlinked npm bin resolution, `stdio` EOF in-flight RPC draining, automatic `<workspace>/.gemini-hub-receipts` fallback when Hub `allowedRoots` is restricted, 170s MCP wall-clock guard, and non-zero exit code on failed `--result`).
+
 ## [0.2.2] - 2026-12-17
 - **Portable MCP launcher**: Switched `mcp_config.json` to `npx -y --package=gemini-local-master-hub ask-gemini-mcp` with zero hardcoded private paths.
 - **CLI bugfix in `ask-gemini-mcp`**: Fixed missing `await` on `--result` CLI command and added `--wait <sec>` polling flag.

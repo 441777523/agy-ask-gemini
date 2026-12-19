@@ -1,6 +1,6 @@
 {
   "name": "agy-ask-gemini",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Antigravity reverse-delegation plugin: offload heavy, high-token codebase exploration, audits, refactoring, and media tasks to local Gemini Desktop via gemini-local-master-hub.",
   "type": "module",
   "license": "MIT",

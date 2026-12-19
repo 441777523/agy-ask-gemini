@@ -21,7 +21,7 @@ Use this skill to keep Antigravity focused on high-leverage orchestration, archi
 1. Prefer the registered `ask-gemini_bridge` MCP tools (`gemini_bridge_status`, `ask_gemini`, `get_gemini_task_result`).
 2. If the current session has not reloaded the MCP server yet, invoke the CLI fallback:
    ```bash
-   npx -y --package=gemini-local-master-hub ask-gemini-mcp --ask "<task>" --mode hub_readonly --workspace "<path>" --timeout 150
+   npx -y --package=gemini-local-master-hub@^2.11.1 ask-gemini-mcp --ask "<task>" --mode hub_readonly --workspace "<path>" --timeout 150
    ```
    *(MCP calls default to 150s to stay under Antigravity's 180s host MCP timeout; for huge tasks that exceed 150s, call `get_gemini_task_result(taskId, waitSec: 60)` to wait and retrieve the receipt.)*
 3. Always specify the narrowest `mode`:

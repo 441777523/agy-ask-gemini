@@ -1,7 +1,7 @@
 {
   "name": "ask-gemini",
   "displayName": "Ask Gemini",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Offload heavy, high-token codebase exploration, auditing, refactoring, and media tasks to local Gemini Desktop via gemini-local-master-hub to save Antigravity quota.",
   "logo": "assets/logo.svg",
   "author": {

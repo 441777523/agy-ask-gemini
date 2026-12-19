@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "--package=gemini-local-master-hub",
+        "--package=gemini-local-master-hub@^2.11.1",
         "ask-gemini-mcp"
       ],
       "env": {

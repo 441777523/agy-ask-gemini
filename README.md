@@ -46,7 +46,7 @@
 ## 前置条件
 
 1. Windows 环境已运行 **Gemini Desktop（`Gemini.exe`）**（可放后台被遮挡，保持未最小化且已登录）。
-2. 已部署并启动 **[gemini-local-master-hub](https://github.com/441777523/gemini-local-master-hub) `v2.11.0+`**（默认 `http://127.0.0.1:28790`），并在 Gemini Desktop 中连接好该 Hub。
+2. 已部署并启动 **[gemini-local-master-hub](https://github.com/441777523/gemini-local-master-hub) `v2.11.1+`**（默认 `http://127.0.0.1:28790`），并在 Gemini Desktop 中连接好该 Hub。
 3. 已安装 `cua-driver`（随 Hub 一键脚本自动配置）。
 
 ---

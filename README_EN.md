@@ -43,7 +43,7 @@ Keep Antigravity focused on high-leverage orchestration, architecture, and final
 ## Prerequisites
 
 1. Windows with **Gemini Desktop (`Gemini.exe`)** open and signed in (can stay behind other windows, not minimized).
-2. **[gemini-local-master-hub](https://github.com/441777523/gemini-local-master-hub) `v2.11.0+`** running locally (`http://127.0.0.1:28790`) and connected to Gemini Desktop.
+2. **[gemini-local-master-hub](https://github.com/441777523/gemini-local-master-hub) `v2.11.1+`** running locally (`http://127.0.0.1:28790`) and connected to Gemini Desktop.
 3. `cua-driver` installed (configured automatically by Hub's setup script).
 
 ---
